@@ -1,0 +1,3 @@
+https://github.com/v71042809-lang/Darrell.gitgit remote add origin https://github.com/v71042809-lang/Darrell.git
+git branch -M main
+git push -u origin main
